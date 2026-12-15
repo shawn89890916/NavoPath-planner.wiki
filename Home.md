@@ -1,126 +1,62 @@
 # NavoPath Wiki
 
-This page explains how NavoPath works at a practical level: what each workspace is for, how tasks move through the system, and what to expect in local versus cloud-backed mode.
+适用版本：[2.2.0 正式版](https://github.com/shawn89890916/NavoPath-planner/releases/tag/v2.2.0) · 更新于 2026-12-15 · [English](#english-guide)
 
-## What NavoPath Is
+NavoPath 把项目、任务和时间轴放在同一个工作区。先把项目拆成任务，再把眼下要做的任务安排到具体时间
 
-NavoPath is a planning tool designed to bridge long-range project thinking with day-level execution.
+## 下载与开始使用
 
-Instead of treating planning and scheduling as separate tools, NavoPath keeps them in one flow:
+| 使用方式 | 打开方式 |
+| --- | --- |
+| 网页版 | [打开网页版](https://app.navopath.com/)，不用注册就能开始 |
+| Windows | 在[官方下载页](https://navopath.com/download)下载安装版；[正式发布页](https://github.com/shawn89890916/NavoPath-planner/releases/latest)也提供便携版 |
+| macOS | 从[正式发布页](https://github.com/shawn89890916/NavoPath-planner/releases/latest)下载 DMG，有通用、Apple 芯片和 Intel 版本 |
 
-- break projects into actionable tasks
-- choose what should move forward now
-- place those tasks onto a real timeline
+首次打开时可选择语言、外观和插件，也可以跳过登录。已安装桌面版可在设置里手动检查更新；日常使用选默认的正式更新渠道
 
-## The Main Model
+## 把项目安排到时间轴
 
-NavoPath revolves around two workspaces:
+1. **整理任务**：在左侧任务区建立项目、任务和子任务，不用一次排完整个项目
+2. **安排时间**：把要做的任务拖到右侧时间轴，拖动时间块可改时间，拖动块的上下边缘可改时长；不用指定具体时间的事项可放进全天栏
+3. **调整计划**：用日、三日、周或月视图查看安排；日、三日和周视图的当前时间线会标出现在的位置
+4. **开始与完成**：从任务区或时间块勾选完成。桌面版可在设置中打开任务开始提醒，无需启用 Navo AI
 
-- `Planning`: organize projects, tasks, and subtasks in a tree
-- `Execute`: schedule selected work on a timeline and run the day
+## 本地数据、云同步与备份
 
-The core idea is simple: not every planned task belongs in today's schedule. Planning stays broad; execution stays selective.
+- **不登录**：桌面数据在这台设备上；网页版数据保存在当前浏览器的站点存储。换设备、换浏览器或清除站点数据前先导出备份
+- **跨设备同步**：在设置的账户区域用邮箱注册，确认邮件后，在各台设备上登录同一个账号。忘记密码可用登录页的找回入口
+- **从旧云端升级**：2.2.0 使用新云端。旧账号和仅存旧云端的数据不会自动迁移，不要把重新注册当成恢复旧数据
+- **恢复工作区**：在还能看到原数据的设备上，打开设置中的 **数据与备份**，先导出备份。升级后注册并登录新账号，再导入备份，核对任务和时间轴是否完整
 
-## Typical Workflow
+## 插件、外观与调用接口
 
-### 1. Build project structure in `Planning`
+- **插件**：用顶栏插件区域的 **＋** 打开添加页；右键插件图标可进入设置或使用该插件提供的快捷操作
+- **专注计时**：官方番茄钟提供倒计时、心流计时和正计时。已启用的桌面小组件也可以从顶栏打开
+- **外观**：在外观设置中更改主题。Liquid Glass、Retro 98 和新拟物等主题可按需安装
+- **Navo AI 与 MCP**：AI 是可选功能，不影响手动排程和本地提醒。连接外部助手请看 [MCP 配置指南](https://github.com/shawn89890916/NavoPath-planner/blob/v2.2.0/docs/mcp-configuration.md)，只授予需要的权限
 
-Start by creating projects and breaking them down into tasks and subtasks.
+[官网更新日志](https://navopath.com/changelog) · [源码与本地启动](https://github.com/shawn89890916/NavoPath-planner/tree/v2.2.0) · [自托管部署](https://github.com/shawn89890916/NavoPath-planner/blob/v2.2.0/docs/dayflow-web-deploy.md)
 
-Use this area to:
+## English guide
 
-- capture long-term goals
-- decompose large work into smaller steps
-- keep related tasks grouped by project
+Applies to [NavoPath 2.2.0 stable](https://github.com/shawn89890916/NavoPath-planner/releases/tag/v2.2.0), released December 15, 2026
 
-### 2. Pick tasks for action
+### Install or open
 
-Once the plan is clear, choose the tasks that should move into active execution.
+Open the [web app](https://app.navopath.com/) without creating an account, or use the [official download page](https://navopath.com/download). The [latest stable release](https://github.com/shawn89890916/NavoPath-planner/releases/latest) includes a Windows installer, a portable Windows build, and macOS disk images for universal, Apple silicon, and Intel installations
 
-This step is important because NavoPath is not trying to show your entire backlog on the daily timeline. It helps you narrow down the work that matters now.
+### Plan and schedule
 
-### 3. Move into `Execute`
+Organize projects, tasks, and subtasks on the left. Drag tasks onto the timeline on the right, or put untimed tasks in the all-day row. Move a time block to reschedule it; drag its top or bottom edge to change the duration. Use the day, three-day, week, or month view to review your plan. Day, three-day, and week views mark the current time. Desktop task-start reminders work without Navo AI
 
-In the `Execute` workspace, selected tasks can be scheduled onto the timeline.
+### Sync, backups, and upgrading
 
-Use this area to:
+- Without an account, data stays on the device or in the current browser's site storage. Export a backup before changing devices or clearing browser data
+- To sync across devices, register with an email address, confirm the email, and sign in to the same account on each device. Use the sign-in screen to reset a password
+- **2.2.0 uses a new cloud service.** Old accounts and data stored only in the previous cloud do not migrate automatically. On a device that still shows your data, export a backup under **Settings → Data & Backup**. Register and sign in to the new account, then import the backup and check your tasks and timeline
 
-- assign tasks to today's work
-- place them into time blocks
-- visually adjust the day when priorities or durations change
+### Plugins and developer guides
 
-### 4. Refine with AI assistance
+Use **＋** in the top plugin toolbar to add plugins. Right-click a plugin icon for settings or available shortcuts. The official Pomodoro combines countdown, flow, and stopwatch modes. Desktop widgets and optional themes can be enabled separately
 
-NavoPath includes AI-assisted planning features that can help generate or refine a daily plan based on the tasks already present in the system.
-
-AI is an assistive layer, not the primary source of truth. The underlying plan and task structure still come from your projects and selections.
-
-## Key Concepts
-
-### Projects
-
-Projects are the top-level containers for organized work. They represent broader goals, initiatives, or areas of responsibility.
-
-### Tasks and subtasks
-
-Tasks can represent concrete work items. Subtasks allow further decomposition when a task is still too large or vague to execute directly.
-
-### Planning picks
-
-Planning picks are the bridge between the tree and the timeline. They represent the tasks you intentionally move from general planning into active consideration.
-
-### Timeline execution
-
-The timeline is where work becomes time-bound. This is the operational layer of the app: what happens today, when it happens, and how the day is shaped in practice.
-
-## Runtime Modes
-
-NavoPath currently supports two main runtime patterns.
-
-### Local preview mode
-
-In local preview mode:
-
-- no Supabase environment variables are required
-- data stays in browser storage
-- the app is useful for development, demos, and local-only usage
-
-This is the fastest way to run the app if you just want to explore the workflow.
-
-### Public web mode
-
-In public web mode:
-
-- `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` are required
-- users can sign up and sign in
-- planner data is stored in Supabase
-
-This mode is intended for persistent usage across sessions and devices.
-
-## Desktop and Web
-
-NavoPath is built as both:
-
-- a web app powered by React + Vite
-- a desktop app packaged with Electron
-
-The core product model is shared across both. The main difference is how the app is delivered and how data is stored/configured.
-
-## Related Files
-
-If you are trying to understand or extend the project, these files are the best starting points:
-
-- `README.md`: product-level overview and setup
-- `docs/dayflow-web-deploy.md`: deployment notes for Cloudflare Pages and Supabase
-- `src/main.tsx`: main application shell and workspace orchestration
-- `src/PlanningView.tsx`: planning tree UI
-- `src/autoSchedule.ts`: deterministic scheduling logic
-- `src/supabasePlannerApi.ts`: cloud-backed planner API integration
-
-## When To Read This Page
-
-This wiki page is most useful when you need one of these:
-
-- a quick conceptual introduction before reading the code
-- a plain-language explanation of how `Planning` and `Execute` fit together
-- a short orientation doc for contributors, testers, or early users
+[Changelog](https://navopath.com/changelog?lang=en) · [MCP configuration](https://github.com/shawn89890916/NavoPath-planner/blob/v2.2.0/docs/mcp-configuration.md) · [Web self-hosting](https://github.com/shawn89890916/NavoPath-planner/blob/v2.2.0/docs/dayflow-web-deploy.md)
